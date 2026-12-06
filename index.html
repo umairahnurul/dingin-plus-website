@@ -1,12 +1,16 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>DINGIN+ | Air Conditioning Solutions</title>
 
     <style>
+
+        /* GENERAL SETTINGS */
         * {
             margin: 0;
             padding: 0;
@@ -14,15 +18,21 @@
             scroll-behavior: smooth;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f9fd;
-            color: #263746;
-        }
+       body {
+    font-family: Arial, sans-serif;
+
+    background-image: url("./images/cold%20bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #263746;
+}
 
         /* NAVIGATION BAR */
         header {
-            background: #ffffff;
+            background: rgba(255, 255, 255, 0.95);
             padding: 18px 8%;
             display: flex;
             justify-content: space-between;
@@ -59,7 +69,13 @@
             justify-content: center;
             text-align: center;
             padding: 60px 20px;
-            background: linear-gradient(135deg, #dff5ff, #8ed5f0);
+        }
+
+        .home-content {
+            background: rgba(255, 255, 255, 0.75);
+            padding: 45px;
+            border-radius: 20px;
+            max-width: 800px;
         }
 
         .home-content h1 {
@@ -99,13 +115,12 @@
         .section-title {
             text-align: center;
             font-size: 35px;
-            color: #087cae;
+            color: #075b83;
             margin-bottom: 35px;
-        }
+	}
 
-        /* ABOUT SECTION */
+	        /* ABOUT SECTION */
         #about {
-            background: white;
             text-align: center;
         }
 
@@ -114,6 +129,9 @@
             margin: auto;
             font-size: 17px;
             line-height: 1.9;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 15px;
         }
 
         .about-boxes {
@@ -125,7 +143,7 @@
         }
 
         .about-card {
-            background: #eaf7fc;
+            background: rgba(255, 255, 255, 0.90);
             padding: 30px;
             border-radius: 15px;
             flex: 1;
@@ -139,7 +157,7 @@
 
         /* PRODUCT SECTION */
         #product {
-            background: #f4f9fd;
+            text-align: center;
         }
 
         .product-container {
@@ -150,7 +168,7 @@
         }
 
         .product-card {
-            background: white;
+            background: rgba(255, 255, 255, 0.92);
             width: 300px;
             padding: 30px;
             text-align: center;
@@ -179,18 +197,26 @@
 
         /* CONTACT SECTION */
         #contact {
-            background: white;
             text-align: center;
         }
 
         .contact-info {
             margin-bottom: 30px;
             line-height: 2;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .contact-form {
             max-width: 550px;
             margin: auto;
+            background: rgba(255, 255, 255, 0.90);
+            padding: 30px;
+            border-radius: 15px;
         }
 
         .contact-form input,
@@ -219,14 +245,16 @@
 
         /* FOOTER */
         footer {
-            background: #075b83;
+            background: rgba(7, 91, 131, 0.95);
             color: white;
             text-align: center;
             padding: 25px;
+            line-height: 1.8;
         }
 
         /* MOBILE RESPONSIVE */
         @media (max-width: 768px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
@@ -252,10 +280,15 @@
                 font-size: 16px;
             }
 
+            .home-content {
+                padding: 25px;
+            }
+
             .section-title {
                 font-size: 28px;
             }
         }
+
     </style>
 </head>
 
@@ -263,6 +296,7 @@
 
     <!-- NAVIGATION BAR -->
     <header>
+
         <div class="logo">DINGIN+</div>
 
         <nav>
@@ -271,11 +305,15 @@
             <a href="#product">Product</a>
             <a href="#contact">Contact Us</a>
         </nav>
+
     </header>
 
-    <!-- HOME -->
+
+    <!-- HOME SECTION -->
     <section id="home">
+
         <div class="home-content">
+
             <h1>Welcome to DINGIN+</h1>
 
             <p>
@@ -284,15 +322,22 @@
                 solutions.
             </p>
 
-            <a href="#product" class="btn">Explore Our Products</a>
+            <a href="#product" class="btn">
+                Explore Our Products
+            </a>
+
         </div>
+
     </section>
 
-    <!-- ABOUT DINGIN+ -->
+
+    <!-- ABOUT DINGIN+ SECTION -->
     <section id="about">
+
         <h2 class="section-title">About DINGIN+</h2>
 
         <div class="about-text">
+
             <p>
                 DINGIN+ is an air-conditioning business that focuses
                 on providing innovative and reliable cooling solutions.
@@ -305,117 +350,175 @@
                 efficient services and modern technology to meet
                 the needs of our customers.
             </p>
+
         </div>
 
         <div class="about-boxes">
 
             <div class="about-card">
+
                 <h3>Our Mission</h3>
+
                 <p>
                     To provide reliable and innovative
                     air-conditioning solutions that improve
                     customers' comfort and satisfaction.
                 </p>
+
             </div>
 
             <div class="about-card">
+
                 <h3>Our Vision</h3>
+
                 <p>
                     To become a trusted air-conditioning
                     provider known for quality, innovation
                     and excellent customer service.
                 </p>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- PRODUCT -->
+
+    <!-- PRODUCT SECTION -->
     <section id="product">
+
         <h2 class="section-title">Our Products & Features</h2>
 
         <div class="product-container">
 
             <div class="product-card">
+
                 <div class="product-icon">❄️</div>
+
                 <h3>Air Conditioning System</h3>
+
                 <p>
                     Designed to provide a comfortable indoor
                     environment with efficient cooling solutions.
                 </p>
+
             </div>
 
             <div class="product-card">
+
                 <div class="product-icon">🌿</div>
+
                 <h3>Advanced Air Filter</h3>
+
                 <p>
                     An integrated air filter feature designed
                     to help improve indoor air quality.
                 </p>
+
             </div>
 
             <div class="product-card">
+
                 <div class="product-icon">📊</div>
+
                 <h3>IPU Reader</h3>
+
                 <p>
                     A special monitoring feature designed to
                     provide users with useful system information.
                 </p>
+
             </div>
 
             <div class="product-card">
+
                 <div class="product-icon">📱</div>
+
                 <h3>Built-in Complaint System</h3>
+
                 <p>
                     Allows customers to submit complaints
                     and report issues more conveniently.
                 </p>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- CONTACT US -->
+
+    <!-- CONTACT US SECTION -->
     <section id="contact">
+
         <h2 class="section-title">Contact Us</h2>
 
         <div class="contact-info">
+
             <p>Have questions about our products or services?</p>
+
             <p>We would love to hear from you!</p>
-            <p>📧 Email: umairahn993@gmail.com</p>
-            <p>📞 Phone: +60 13-437 3605</p>
+
+            <p>📧 Email: dingin+@email.com</p>
+
+            <p>📞 Phone: +60 13 437 3605</p>
+
             <p>📍 Location: Malaysia</p>
+
         </div>
 
         <form class="contact-form" onsubmit="sendMessage(event)">
 
-            <input type="text" placeholder="Your Name" required>
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
 
-            <input type="email" placeholder="Your Email" required>
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
 
-            <textarea rows="5"
+            <textarea
+                rows="5"
                 placeholder="Write your message here..."
-                required></textarea>
+                required
+            ></textarea>
 
-            <button type="submit">Send Message</button>
+            <button type="submit">
+                Send Message
+            </button>
 
         </form>
+
     </section>
+
 
     <!-- FOOTER -->
     <footer>
+
         <p>© 2026 DINGIN+. All Rights Reserved.</p>
+
         <p>Keeping You Cool, Keeping You Comfortable.</p>
+
     </footer>
 
+
+    <!-- JAVASCRIPT -->
     <script>
+
         function sendMessage(event) {
+
             event.preventDefault();
 
             alert("Thank you for contacting DINGIN+!");
 
             event.target.reset();
+
         }
+
     </script>
 
 </body>
